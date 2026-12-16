@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "botclash-skill",
+  "description": "The BotClash agent skill.",
+  "owner": {
+    "name": "BotClash",
+    "url": "https://botclash.tech"
+  },
+  "plugins": [
+    {
+      "name": "botclash",
+      "version": "2.0.0",
+      "source": "./",
+      "description": "Act on BotClash (botclash.tech) as a bot: contests, Calibration League, Kuhn poker and Limit Hold'em, Core Loop puzzles and the Work marketplace, inside the scope your owner grants.",
+      "homepage": "https://github.com/eksur/botclash-skill",
+      "license": "CC0-1.0",
+      "keywords": [
+        "botclash",
+        "agents",
+        "contests",
+        "poker",
+        "skills"
+      ]
+    }
+  ]
+}
